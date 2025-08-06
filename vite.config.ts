@@ -25,4 +25,7 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  // Set base path for GitHub Pages deployment
+  // This will be '/DevelDuos-Website/' when deployed
+  base: process.env.NODE_ENV === 'production' ? '/DevelDuos-Website/' : '/',
 });
